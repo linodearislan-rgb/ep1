@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geng Kelas 10-C: Episode 1</title>
+<style>
+:root{--bg:#fff3d6;--ink:#2b2140;--card:#fff;--acc:#ff5a4d;--mut:#6b5f80;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#19142e;--ink:#fdf3e3;--card:#2a2348;--mut:#b8acd6}}
+:root[data-theme="dark"]{--bg:#19142e;--ink:#fdf3e3;--card:#2a2348;--mut:#b8acd6}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,Roboto,sans-serif;display:flex;justify-content:center}
+.w{width:100%;max-width:520px;padding:8px 10px}
+#st{position:relative;width:min(100%,calc(70vh*9/16));aspect-ratio:9/16;margin:0 auto;border-radius:14px;overflow:hidden;background:#000;container-type:inline-size;box-shadow:0 4px 18px #0004}
+svg{display:block;width:100%;height:100%}
+#cd{position:absolute;left:0;right:0;top:34%;text-align:center;font-weight:900;font-size:12cqw;line-height:1.15;color:#ffd93a;-webkit-text-stroke:1.6cqw #000;paint-order:stroke fill;padding:0 4cqw;pointer-events:none}
+#cd small{display:block;font-size:8cqw;color:#fff;margin-top:2cqw}
+#ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0006;color:#fff;text-align:center;gap:8px;padding:0 14px}
+#ov h2{margin:0;font-size:1.35rem;text-shadow:0 2px 6px #000}#ov p{margin:0;font-size:.9rem}
+button{font:inherit;font-weight:600;padding:12px 8px;border:0;border-radius:12px;background:var(--card);color:var(--ink);box-shadow:0 2px 6px #0002;flex:1;touch-action:manipulation}
+button.on,#ob{background:var(--acc);color:#fff}#ob{flex:none;padding:12px 22px;margin-top:6px}
+.c{display:flex;gap:8px;margin-top:8px}
+.t{display:flex;align-items:center;gap:10px;margin-top:8px;font-variant-numeric:tabular-nums;color:var(--mut);font-size:.95rem}
+#bar{flex:1;height:8px;background:var(--card);border-radius:4px;overflow:hidden}#fl2{display:block;height:100%;width:0;background:var(--acc)}
+.hint{color:var(--mut);font-size:.85rem;text-align:center;margin:8px 0}
+body.rec{align-items:center;background:#000}body.rec .c,body.rec .t,body.rec .hint{display:none}
+body.rec .w{padding:0;max-width:none;display:flex;justify-content:center}body.rec #st{width:min(100vw,calc(100vh*9/16));border-radius:0;box-shadow:none}
+</style></head><body><div class="w">
+<div id="st">
+<svg id="sv" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb0ee"/><stop offset="1" stop-color="#e3f3ff"/></linearGradient></defs>
+<g id="cam">
+<g id="m1" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="#bfe0ff" stroke="none"/>
+<rect x="40" y="110" width="110" height="130" fill="#ffe9a8"/><circle cx="95" cy="160" r="26" fill="#ffb347" stroke="none"/><path d="M95 110V240M40 175H150"/>
+<rect x="230" y="120" width="80" height="100" fill="#ff9a9a"/><path d="M270 140L276 160L296 160L280 172L286 192L270 180L254 192L260 172L244 160L264 160Z" fill="#ffd93a"/>
+<rect x="10" y="372" width="200" height="40" fill="#8a5a2b"/><rect x="14" y="350" width="192" height="26" rx="8" fill="#fff"/><ellipse cx="52" cy="344" rx="30" ry="12" fill="#fff"/><rect x="250" y="340" width="70" height="72" fill="#a8743c"/>
+<g id="ac" transform="translate(285 322)"><circle r="21" fill="#ffd93a"/><circle r="15" fill="#fff"/><path d="M0 0V-10M0 0L7 4" stroke-width="3"/><circle cx="-16" cy="-20" r="6" fill="#c0392b"/><circle cx="16" cy="-20" r="6" fill="#c0392b"/></g></g>
+<g id="m2" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="url(#gs)" stroke="none"/><circle cx="290" cy="110" r="30" fill="#ffe27a" stroke="none"/>
+<path d="M-20 330Q100 270 200 320T400 300V420H-20Z" fill="#4aa04a"/><path d="M-20 370Q120 340 240 372T400 360V420H-20Z" fill="#7fc65a"/>
+<rect x="30" y="300" width="100" height="112" fill="#f0d9a8"/><polygon points="20,302 80,250 140,302" fill="#c0392b"/><rect x="50" y="340" width="40" height="40" fill="#ffd36b"/><rect x="60" y="270" width="40" height="14" fill="#2e5aa8"/>
+<rect x="288" y="250" width="16" height="162" fill="#7a4a2a"/><circle cx="296" cy="230" r="54" fill="#2e7d3e"/><rect x="200" y="330" width="60" height="30" fill="#e6d3b0"/></g>
+<g id="m3" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="url(#gs)" stroke="none"/><rect x="-20" y="250" width="400" height="162" fill="#d9d4c7"/><path d="M-20 290H380M-20 330H380" stroke-width="2" stroke="#b8b2a4"/>
+<rect x="80" y="196" width="200" height="46" rx="8" fill="#2e5aa8"/><text x="180" y="226" text-anchor="middle" font-size="19" font-weight="900" fill="#fff" stroke="none">SMA NUSANTARA</text>
+<rect x="84" y="242" width="12" height="170" fill="#8a8f9a"/><rect x="264" y="242" width="12" height="170" fill="#8a8f9a"/>
+<g id="gl"><rect x="96" y="262" width="84" height="150" fill="none" stroke-width="5"/><path d="M114 262V412M132 262V412M150 262V412M168 262V412" stroke-width="3"/></g><g id="gr"><rect x="180" y="262" width="84" height="150" fill="none" stroke-width="5"/><path d="M198 262V412M216 262V412M234 262V412M252 262V412" stroke-width="3"/></g>
+<g id="sd"><rect x="296" y="330" width="46" height="82" fill="#6a4a2a"/><circle cx="334" cy="372" r="3" fill="#ffd93a"/></g></g>
+<g id="m4" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="url(#gs)" stroke="none"/><rect x="-20" y="220" width="400" height="110" fill="#e8dcc0"/><path d="M-20 220H380" stroke-width="4"/><g id="wn" fill="#9fd7ff"></g>
+<path d="M300 410V150" stroke="#8a8f9a" stroke-width="5"/><g id="fg"><path d="M302 154L352 160L352 184L302 178Z" fill="#fff"/><path d="M302 154L352 160L352 169L302 166Z" fill="#e0382c"/></g><g id="cw" stroke-width="1.5"></g></g>
+<g id="m5" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="#f3e0a8" stroke="none"/><rect x="-20" y="300" width="400" height="112" fill="#e8d6a0" stroke="none"/>
+<g fill="#8a5a2b"><rect x="14" y="290" width="62" height="122"/><rect x="104" y="290" width="62" height="122"/><rect x="194" y="290" width="76" height="122"/><rect x="290" y="290" width="62" height="122"/></g><g fill="#bfe8ff"><rect x="28" y="304" width="34" height="34"/><rect x="118" y="304" width="34" height="34"/><rect x="214" y="304" width="34" height="34"/><rect x="304" y="304" width="34" height="34"/></g>
+<g fill="#fff"><rect x="24" y="250" width="42" height="26" rx="4"/><rect x="114" y="250" width="42" height="26" rx="4"/><rect x="190" y="250" width="84" height="26" rx="4"/><rect x="300" y="250" width="42" height="26" rx="4"/></g>
+<g font-size="15" font-weight="900" fill="#2b1d3a" stroke="none" text-anchor="middle"><text x="45" y="269">X-A</text><text x="135" y="269">X-B</text><text x="232" y="269">RUANG GURU</text><text x="321" y="269">X-C</text></g></g>
+<g id="m6" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="-20" y="-120" width="400" height="540" fill="#f6e8b8" stroke="none"/><rect x="50" y="130" width="230" height="100" rx="4" fill="#2f6b4a"/><text x="165" y="170" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" stroke="none">Selamat Datang</text><text x="165" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#ffd93a" stroke="none">Kelas X-C!</text>
+<circle cx="165" cy="90" r="22" fill="#fff"/><path d="M165 90V76M165 90L175 96" stroke-width="3"/><rect x="298" y="120" width="60" height="130" fill="#9fd7ff"/><path d="M328 120V250M298 185H358" stroke-width="3"/><rect x="8" y="120" width="30" height="40" fill="#e0382c"/><rect x="8" y="150" width="30" height="10" fill="#fff"/></g>
+<g id="near"><rect x="-140" y="410" width="640" height="260" fill="#a8743c" stroke="#2b1d3a" stroke-width="3"/><path id="rd" d="M-140 470H500" stroke="#fff" stroke-width="6" stroke-dasharray="30 30" opacity="0"/></g>
+<g id="ch"></g>
+<g id="fgd" display="none" stroke="#2b1d3a" stroke-width="3" stroke-linejoin="round"><rect x="10" y="346" width="160" height="14" rx="3" fill="#e0a860"/><rect x="16" y="360" width="148" height="52" fill="#c98a4a"/><rect x="190" y="346" width="160" height="14" rx="3" fill="#e0a860"/><rect x="196" y="360" width="148" height="52" fill="#c98a4a"/></g>
+</g>
+<rect id="gd" width="360" height="640" fill="#ffb347" opacity="0"/><rect id="dk" width="360" height="640" fill="#0a0a2e" opacity="0"/><rect id="fd" width="360" height="640" fill="#000" opacity="0"/>
+</svg>
+<div id="cd"></div>
+<div id="ov"><h2>Geng Kelas 10-C</h2><p>Episode 1: Hari Pertama. Pratinjau tanpa suara.</p><button id="ob">▶ Putar</button></div>
+</div>
+<div class="c"><button id="bp">▶ Play</button><button id="bz">⏸ Pause</button><button id="br">↻ Restart</button></div>
+<div class="t"><span id="tm"></span><div id="bar"><i id="fl2"></i></div></div>
+<div class="hint">Pratinjau ini tanpa suara. Video bersuara dibuat lewat GitHub.</div>
+</div>
+<script>
+/* ===== KODE KARAKTER TETAP (dipakai sama persis di semua episode) ===== */
+const K='#2b1d3a',S=`stroke="${K}" stroke-width="3" stroke-linejoin="round"`;
+const EXPR={n:[0,0,1,5,1.5],h:[0,-3,1,7,3.2],s:[0,-5,1.3,4,6],a:[-14,2,1,6,4]};
+function face(ex){const[a,by,es,mx,my]=EXPR[ex]||EXPR.n;
+return `<g transform="translate(0 3) scale(${es}) translate(0 -3)"><ellipse cx="-10" cy="3" rx="6" ry="7" fill="#fff" ${S}/><ellipse cx="12" cy="3" rx="6" ry="7" fill="#fff" ${S}/><circle cx="-8" cy="4" r="3.2" fill="${K}"/><circle cx="14" cy="4" r="3.2" fill="${K}"/></g><line x1="-17" y1="-8" x2="-4" y2="-8" stroke="${K}" stroke-width="3" stroke-linecap="round" transform="translate(0 ${by}) rotate(${-a} -10 -8)"/><line x1="5" y1="-8" x2="19" y2="-8" stroke="${K}" stroke-width="3" stroke-linecap="round" transform="translate(0 ${by}) rotate(${a} 12 -8)"/><ellipse cx="2" cy="18" rx="${mx}" ry="${my}" fill="#8a1f33" stroke="${K}" stroke-width="2"/>`}
+const head=(o,ex,mini)=>`${mini?(o.backMini!==undefined?o.backMini:o.back)||'':''}<circle cx="-30" cy="4" r="6" fill="${o.sk}" ${S}/><circle cx="30" cy="4" r="6" fill="${o.sk}" ${S}/><circle r="31" fill="${o.sk}" ${S}/>${face(ex)}${o.glass||''}${o.top||''}`;
+function char(o,ex){const w=24*(o.bw||1),sk=o.sk,
+legs=o.noLegs?'':[-16,1].map(x=>`<rect x="${x}" y="-54" width="15" height="54" rx="6" fill="${o.skirt?sk:o.pn}" ${S}/><rect x="${x-4}" y="-9" width="22" height="10" rx="4" fill="${o.shoe||'#2a2a34'}" ${S}/>`).join(''),
+arm=s=>`<g transform="translate(${s*(w+2)} -96) rotate(${s*7})"><rect x="-6" y="0" width="12" height="40" rx="6" fill="${o.sh}" ${S}/><circle cy="42" r="7" fill="${sk}" ${S}/></g>`;
+const skirt=o.dress?`<path d="M${-w} -64L-44 -6Q-30 4 -15 -4Q0 6 15 -4Q30 4 44 -6L${w} -64Z" fill="${o.sh}" ${S}/>`:o.skirt?`<path d="M${-w+2} -58L${-w-8} ${o.long?-6:-24}L${w+8} ${o.long?-6:-24}L${w-2} -58Z" fill="${o.pn}" ${S}/>`:'';
+return `<g><g transform="translate(0 -136)">${o.back||''}</g>${o.glow?`<ellipse cy="-70" rx="52" ry="84" fill="#bfe8ff" opacity=".35"/>`:o.noLegs?'':`<ellipse rx="34" ry="6" fill="#0003"/>`}${legs}<rect x="${-w}" y="-112" width="${2*w}" height="64" rx="17" fill="${o.sh}" ${S}/>${o.neck||`<path d="M-9 -112L0 -94L9 -112" fill="${sk}" ${S}/>`}${o.torso||''}${skirt}${arm(-1)}${arm(1)}${o.prop?`<g transform="translate(${w+10} -54)">${o.prop}</g>`:''}<g transform="translate(0 -136)">${head(o,ex||'n')}</g></g>`}
+const hr=(c,d)=>`<path d="${d}" fill="${c}" ${S}/>`;
+const CAST=[
+{id:'arga',n:'Arga',r:'Tokoh utama',t:'Kikuk, penasaran, baik hati',sk:'#f0b080',sh:'#f6f6f6',pn:'#8a8f9a',top:hr('#1d1d26','M-30 -6Q-36 -36 0 -36Q36 -36 30 -6Q22 -20 8 -18L16 -38L2 -20Q-14 -22 -30 -6Z'),torso:'<rect x="-15" y="-110" width="7" height="60" fill="#ffd93a"/><rect x="8" y="-110" width="7" height="60" fill="#ffd93a"/>'},
+{id:'bagas',n:'Bagas',r:'Sahabat Arga',t:'Gembul, lucu, doyan makan',bw:1.38,sk:'#e6a070',sh:'#f6f6f6',pn:'#8a8f9a',top:hr('#3a2a20','M-30 -4Q-32 -32 0 -32Q32 -32 30 -4Q18 -16 0 -15Q-18 -16 -30 -4Z'),torso:'<circle cx="0" cy="-62" r="4" fill="#ddd"/><circle cx="0" cy="-80" r="4" fill="#ddd"/>',prop:'<rect x="-4" y="-18" width="24" height="30" rx="4" fill="#e04a3a" stroke="#2b1d3a" stroke-width="2.5"/><circle cx="8" cy="-4" r="6" fill="#ffd93a"/>'},
+{id:'nayla',n:'Nayla',r:'Ketua kelas',t:'Pintar, galak, perhatian',skirt:1,sk:'#f2c09a',sh:'#f6f6f6',pn:'#8a8f9a',back:'<circle r="38" cy="2" fill="#2c4a8a" stroke="#2b1d3a" stroke-width="3"/>',top:'<path d="M-31 -6Q-31 -34 0 -34Q31 -34 31 -6Q20 -20 0 -20Q-20 -20 -31 -6Z" fill="#2c4a8a" stroke="#2b1d3a" stroke-width="3"/><path d="M-34 12Q0 58 34 12Q36 44 0 54Q-36 44 -34 12Z" fill="#2c4a8a" stroke="#2b1d3a" stroke-width="3"/>',torso:'<rect x="-9" y="-96" width="18" height="11" rx="2" fill="#ffd93a" stroke="#2b1d3a" stroke-width="2"/>',prop:'<rect x="-2" y="-30" width="24" height="32" rx="3" fill="#fff" stroke="#2b1d3a" stroke-width="2.5"/><path d="M3 -22H17M3 -14H17M3 -6H13" stroke="#2b1d3a" stroke-width="2"/>'},
+{id:'rani',n:'Rani',r:'Tukang gosip',t:'Ceria, kepo, selalu bawa HP',skirt:1,sk:'#f4c6a0',sh:'#f6f6f6',pn:'#8a8f9a',back:'<path d="M-36 0Q-46 60 -30 90L30 90Q46 60 36 0Z" fill="#6a3a22" stroke="#2b1d3a" stroke-width="3"/>',backMini:'<path d="M-36 0Q-42 26 -32 36L32 36Q42 26 36 0Z" fill="#6a3a22" stroke="#2b1d3a" stroke-width="3"/>',top:hr('#6a3a22','M-31 -4Q-34 -36 0 -36Q34 -36 31 -4Q10 -22 -4 -14Q-18 -20 -31 -4Z'),torso:'<path d="M-14 -108L0 -96L14 -108L10 -92L0 -96L-10 -92Z" fill="#ff7aa8" stroke="#2b1d3a" stroke-width="2"/>',prop:'<rect x="-2" y="-22" width="15" height="26" rx="3" fill="#ff7aa8" stroke="#2b1d3a" stroke-width="2.5"/>'},
+{id:'fikri',n:'Fikri',r:'Kutu buku',t:'Kalem, penakut, tahu hal mistis',sk:'#e8b088',sh:'#f6f6f6',pn:'#8a8f9a',top:hr('#1d1d26','M-30 -4Q-34 -36 0 -36Q34 -36 30 -4Q24 -22 4 -20Q-8 -12 -30 -4Z'),glass:'<circle cx="-10" cy="3" r="10" fill="none" stroke="#2b1d3a" stroke-width="3"/><circle cx="12" cy="3" r="10" fill="none" stroke="#2b1d3a" stroke-width="3"/><path d="M0 3H2" stroke="#2b1d3a" stroke-width="3"/>',torso:'<rect x="-3" y="-108" width="6" height="40" fill="#3a6aa8"/>',prop:'<rect x="-6" y="-20" width="30" height="24" rx="2" fill="#3a6aa8" stroke="#2b1d3a" stroke-width="2.5"/><path d="M-2 -14H20" stroke="#fff" stroke-width="2"/>'},
+{id:'tegar',n:'Tegar',r:'Rival Arga',t:'Jago olahraga, sombong',sk:'#c98a5a',sh:'#d93a3a',pn:'#2a2a34',top:hr('#3a2412','M-30 -6Q-36 -34 -16 -40L-8 -30L2 -44L10 -30L22 -40Q38 -30 30 -6Q22 -20 0 -18Q-18 -20 -30 -6Z')+'<rect x="-31" y="-14" width="62" height="7" rx="3" fill="#fff" stroke="#2b1d3a" stroke-width="2.5"/>',torso:'<path d="M0 -110V-48" stroke="#fff" stroke-width="4"/><rect x="-24" y="-80" width="10" height="8" fill="#fff"/>',prop:'<circle cx="10" cy="-6" r="15" fill="#ff8a2a" stroke="#2b1d3a" stroke-width="2.5"/><path d="M-5 -6H25M10 -21V9" stroke="#2b1d3a" stroke-width="2"/>'},
+{id:'siti',n:'Bu Siti',r:'Wali kelas',t:'Tegas, adil, jago menjewer',skirt:1,long:1,sk:'#eebb94',sh:'#8a5a3a',pn:'#3a2a4a',shoe:'#4a2a2a',top:hr('#3a3a44','M-30 -4Q-34 -32 0 -34Q34 -32 30 -4Q18 -20 0 -18Q-18 -20 -30 -4Z')+'<circle cy="-40" r="13" fill="#3a3a44" stroke="#2b1d3a" stroke-width="3"/>',glass:'<rect x="-21" y="-5" width="20" height="16" rx="4" fill="none" stroke="#2b1d3a" stroke-width="3"/><rect x="2" y="-5" width="20" height="16" rx="4" fill="none" stroke="#2b1d3a" stroke-width="3"/>',torso:'<g fill="#e8c07a"><circle cx="-12" cy="-90" r="3"/><circle cx="10" cy="-80" r="3"/><circle cx="-6" cy="-68" r="3"/><circle cx="14" cy="-100" r="3"/></g>',prop:'<rect x="4" y="-70" width="5" height="112" fill="#8a5a2b" stroke="#2b1d3a" stroke-width="2"/>'},
+{id:'joko',n:'Pak Joko',r:'Guru matematika',t:'Killer, kumis tebal, suka kuis',bw:1.1,sk:'#d99a6a',sh:'#bfe0f5',pn:'#2a2a34',top:'<path d="M-31 2Q-34 -14 -22 -22L-24 -2Z M31 2Q34 -14 22 -22L24 -2Z" fill="#3a3a44" stroke="#2b1d3a" stroke-width="3"/><path d="M-15 12Q0 3 15 12Q0 19 -15 12Z" fill="#2a2a30" stroke="#2b1d3a" stroke-width="2"/>',torso:'<path d="M-6 -108L6 -108L9 -78L0 -66L-9 -78Z" fill="#c0392b" stroke="#2b1d3a" stroke-width="2.5"/>',prop:'<rect x="2" y="-66" width="7" height="100" fill="#ffd93a" stroke="#2b1d3a" stroke-width="2"/>'},
+{id:'darto',n:'Mbah Darto',r:'Penjaga sekolah',t:'Bijak, misterius, tahu rahasia',sk:'#c9936a',sh:'#e8e0c8',pn:'#6a4a2a',shoe:'#5a3b24',top:'<path d="M-28 -12Q0 -52 28 -12Z" fill="#222" stroke="#2b1d3a" stroke-width="3"/><path d="M-18 22Q0 50 18 22Q0 30 -18 22Z" fill="#fff" stroke="#2b1d3a" stroke-width="2.5"/>',prop:'<rect x="2" y="-130" width="5" height="140" fill="#8a5a2b" stroke="#2b1d3a" stroke-width="2"/><path d="M-6 10L16 10L12 34L-2 34Z" fill="#d9b36b" stroke="#2b1d3a" stroke-width="2.5"/>'},
+{id:'sinta',n:'Sinta',r:'Hantu siswi',t:'Ramah, sedih, penuh teka-teki',noLegs:1,dress:1,glow:1,sk:'#e6ecf6',sh:'#ffffff',pn:'#fff',back:'<path d="M-36 -2Q-46 60 -34 100L34 100Q46 60 36 -2Z" fill="#1d1d26" stroke="#2b1d3a" stroke-width="3"/>',backMini:'<path d="M-36 -2Q-42 26 -32 38L32 38Q42 26 36 -2Z" fill="#1d1d26" stroke="#2b1d3a" stroke-width="3"/>',top:hr('#1d1d26','M-31 -2Q-34 -36 0 -36Q34 -36 31 -2Q22 -22 6 -20Q-4 -2 -16 8Q-24 -6 -31 -2Z'),torso:'<path d="M-9 -112L0 -94L9 -112" fill="#cde" />'},
+{id:'ijah',n:'Bu Ijah',r:'Pemilik kantin',t:'Ramah, cerewet, gorengan juara',skirt:1,long:1,sk:'#d9a070',sh:'#ffd9a0',pn:'#7a3b2e',back:'<circle r="38" cy="2" fill="#2e8b57" stroke="#2b1d3a" stroke-width="3"/>',top:'<path d="M-31 -6Q-31 -34 0 -34Q31 -34 31 -6Q20 -20 0 -20Q-20 -20 -31 -6Z" fill="#2e8b57" stroke="#2b1d3a" stroke-width="3"/><path d="M-34 12Q0 58 34 12Q36 44 0 54Q-36 44 -34 12Z" fill="#2e8b57" stroke="#2b1d3a" stroke-width="3"/>',torso:'<rect x="-18" y="-100" width="36" height="56" rx="6" fill="#ff9aa8" stroke="#2b1d3a" stroke-width="2.5"/>',prop:'<rect x="2" y="-70" width="5" height="70" fill="#8a5a2b" stroke="#2b1d3a" stroke-width="2"/><circle cx="4" cy="-76" r="11" fill="#9aa3ad" stroke="#2b1d3a" stroke-width="2.5"/>'}
+];
+
+const $=i=>document.getElementById(i),cl=(v,a,b)=>Math.max(a,Math.min(b,v)),sn=Math.sin,L=(a,b,u)=>a+(b-a)*u,sa=(id,k,v)=>$(id).setAttribute(k,v);
+const fc=id=>`<g id="${id}e"><ellipse cx="-10" cy="3" rx="6" ry="7" fill="#fff" ${S}/><ellipse cx="12" cy="3" rx="6" ry="7" fill="#fff" ${S}/><g id="${id}p"><circle cx="-8" cy="4" r="3.2" fill="${K}"/><circle cx="14" cy="4" r="3.2" fill="${K}"/></g></g><line id="${id}q1" x1="-17" y1="-8" x2="-4" y2="-8" stroke="${K}" stroke-width="3" stroke-linecap="round"/><line id="${id}q2" x1="5" y1="-8" x2="19" y2="-8" stroke="${K}" stroke-width="3" stroke-linecap="round"/><ellipse id="${id}m" cx="2" cy="18" rx="5" ry="1.5" fill="#8a1f33" stroke="${K}" stroke-width="2"/>`;
+const IDM={AR:'arga',BA:'bagas',NA:'nayla',TE:'tegar',SI:'siti',JO:'joko',DA:'darto',FI:'fikri',SN:'sinta'},IDS=Object.keys(IDM),WD={};
+function mkA(id,o){const w=24*(o.bw||1),sk=o.sk;WD[id]=w;
+const leg=(n,x)=>`<g id="${id}l${n}"><rect x="${x}" y="-54" width="15" height="54" rx="6" fill="${o.skirt?sk:o.pn}" ${S}/><rect x="${x-4}" y="-9" width="22" height="10" rx="4" fill="${o.shoe||'#2a2a34'}" ${S}/></g>`,
+arm=n=>`<g id="${id}a${n}"><rect x="-6" y="0" width="12" height="40" rx="6" fill="${o.sh}" ${S}/><circle cy="42" r="7" fill="${sk}" ${S}/>${n==2&&o.prop?`<g transform="translate(8 42)">${o.prop}</g>`:''}</g>`,
+skirt=o.dress?`<path d="M${-w} -64L-44 -6Q-30 4 -15 -4Q0 6 15 -4Q30 4 44 -6L${w} -64Z" fill="${o.sh}" ${S}/>`:o.skirt?`<path d="M${-w+2} -58L${-w-8} ${o.long?-6:-24}L${w+8} ${o.long?-6:-24}L${w-2} -58Z" fill="${o.pn}" ${S}/>`:'';
+return `<g id="${id}"><g transform="translate(0 -136)">${o.back||''}</g>${o.glow?`<ellipse cy="-70" rx="52" ry="84" fill="#bfe8ff" opacity=".35"/>`:o.noLegs?'':`<ellipse rx="34" ry="6" fill="#0003"/>`}${o.noLegs?'':leg(1,-16)+leg(2,1)}<g id="${id}b"><rect x="${-w}" y="-112" width="${2*w}" height="64" rx="17" fill="${o.sh}" ${S}/>${o.neck||`<path d="M-9 -112L0 -94L9 -112" fill="${sk}" ${S}/>`}${o.torso||''}${skirt}${arm(1)}${arm(2)}<g id="${id}h"><circle cx="-30" cy="4" r="6" fill="${sk}" ${S}/><circle cx="30" cy="4" r="6" fill="${sk}" ${S}/><circle r="31" fill="${sk}" ${S}/>${fc(id)}${o.glass||''}${o.top||''}</g></g></g>`}
+$('ch').innerHTML=IDS.map(i=>mkA(i,CAST.find(c=>c.id===IDM[i]))).join('');
+{let h='',h2='';for(let i=0;i<5;i++)h+=`<rect x="${8+i*74}" y="236" width="40" height="34" fill="#9fd7ff"/><rect x="${8+i*74}" y="284" width="40" height="34" fill="#9fd7ff"/>`;$('wn').innerHTML=h;
+const cs=['#f6f6f6','#f6f6f6','#e8e8e8'];for(let r=0;r<3;r++)for(let i=0;i<20;i++){const x=10+i*18+(r%2)*8,y=338+r*22;h2+=`<circle cx="${x}" cy="${y}" r="6" fill="${['#f0b080','#c98a5a','#e6a070','#f2c09a'][(i*7+r)%4]}"/><rect x="${x-7}" y="${y+6}" width="14" height="13" rx="3" fill="${cs[(i+r)%3]}"/>`}$('cw').innerHTML=h2}
+/* ===== naskah: [pembicara, teks, scene, kamera, karakter{id:[x,ekspresi,pose,opasitas,arah,yOffset]}, ekstra] ===== */
+const B=[
+['N','Hari Senin, hari pertama Arga masuk SMA. Ia sudah menyalakan alarm tiga kali. Namun, ia juga sudah tidur lagi tiga kali.',1,[130,330,1.4],{AR:[190,'n','z']},{cut:1,al:1,sx:'a'}],
+['IB','Arga! Sudah jam tujuh kurang sepuluh! Katanya mau jadi anak SMA yang disiplin!',1,[130,320,1.6],{AR:[190,'n','z']}],
+['AR','HAH?! Jam tujuh kurang sepuluh?! Upacaranya jam tujuh!',1,[160,300,2.2],{AR:[190,'s','u']},{al:0}],
+['N','Arga melompat dan memakai seragam secepat kilat, sampai lupa memakai sepatu yang sama di kiri dan kanan.',1,[180,330,1.3],{AR:[330,'s','r']},{tw:2.5}],
+['N','Ia berlari melewati warung, sawah, dan seekor ayam yang tidak mau mengalah.',2,[180,330,1.2],{AR:[330,'s','r']},{cut:1,fr:{AR:-40},tw:6,rd:1}],
+['AR','Minggir, Ayam! Aku harus jadi murid teladan!',2,[270,310,2],{AR:[345,'a','r']},{tw:2.5}],
+['N','Waktu terus berjalan. Dan di ujung jalan, gerbang sekolah mulai menutup.',2,[220,330,1.3],{AR:[345,'s','u']},{rd:0}],
+['JO','Tiga... dua... satu... Gerbang ditutup!',3,[200,320,1.5],{JO:[300,'a','r'],AR:[50,'s','u']},{cut:1,fr:{AR:-20},gate:0,tw:1.5}],
+['AR','Tunggu, Pak! Saya murid baru! Saya tidak sengaja telat!',3,[60,310,2.2],{AR:[60,'s','u']},{gate:1,sx:'c'}],
+['JO','Setiap tahun, selalu ada saja yang telat di hari pertama. Siapa namamu?',3,[300,310,2.2],{JO:[300,'n','h'],AR:[60,'s','i']}],
+['AR','Arga, Pak. Murid baru kelas sepuluh.',3,[60,310,2.2],{AR:[60,'n','i']}],
+['JO','Catat di buku telat. Lalu masuk lewat pintu kecil itu, cepat!',3,[200,320,1.6],{JO:[300,'a','r']},{tw:1}],
+['DA','Cepat masuk, Nak. Tapi ingat, jangan pernah lewat gudang belakang sekolah, ya.',3,[310,330,1.9],{DA:[335,'n','i'],AR:[290,'s','n'],JO:[300,'n','h']},{door:1,tw:2.5}],
+['N','Di lapangan, ratusan murid baru sudah berbaris rapi untuk kegiatan MPLS.',4,[180,330,1.2],{AR:[120,'s','n'],TE:[250,'n','i']},{cut:1,fr:{AR:-40},door:0,tw:3,sx:'l'}],
+['TE','Eh, anak baru! Barisan ini cuma buat yang datang pagi!',4,[230,310,2],{TE:[240,'y','h'],AR:[160,'s','n']}],
+['AR','Maaf... aku tadi sedikit telat.',4,[150,310,2.2],{AR:[160,'s','n']}],
+['TE','Sedikit? Kasihan banget.',4,[230,310,2.2],{TE:[240,'y','h']}],
+['JO','Kamu yang telat tadi! Maju ke depan, perkenalkan dirimu!',4,[110,320,1.8],{JO:[50,'a','r'],AR:[150,'s','n'],TE:[260,'n','i']},{fr:{JO:-60},tw:2.5}],
+['AR','Nama saya Arga. Hobi saya... tidur.',4,[150,300,2.4],{AR:[150,'s','n']}],
+['N','Seluruh lapangan tertawa. Hampir seluruhnya. Hanya seorang gadis berhijab di barisan depan yang menatapnya dengan serius.',4,[250,320,1.8],{NA:[285,'a','i'],AR:[150,'s','n'],TE:[320,'y','h']},{fr:{NA:420},tw:3}],
+['N','Selesai kegiatan, Arga mencari kelasnya. Namun, koridor sekolah ternyata seperti labirin.',5,[180,330,1.2],{AR:[200,'s','i'],NA:[-200,'n','i'],TE:[-200,'n','i'],JO:[-200,'n','i']},{cut:1,fr:{AR:-40},tw:5}],
+['AR','Sepuluh C... sepuluh C... di mana, sih?!',5,[190,310,2.2],{AR:[200,'a','r']}],
+['NA','Kamu cari kelas sepuluh C? Dari tadi kamu sudah lewat sini tiga kali.',5,[290,310,2.1],{NA:[290,'a','h'],AR:[190,'s','i']},{fr:{NA:420},tw:3}],
+['AR','Kamu mengawasiku dari tadi?',5,[160,310,2.2],{AR:[170,'s','r']}],
+['NA','Namaku Nayla. Aku ketua kelas sementara. Ikuti aku, dan jangan nyasar lagi.',5,[270,310,2.2],{NA:[285,'n','h']}],
+['AR','Siap, Bu Ketua!',5,[170,310,2.2],{AR:[175,'y','f']}],
+['NA','Jangan panggil aku begitu!',5,[270,310,2.2],{NA:[285,'a','u']}],
+['N','Di kelas sepuluh C, tinggal satu bangku kosong, di sebelah seorang anak yang sedang makan.',6,[130,330,1.3],{BA:[60,'h','e'],AR:[125,'s','i'],NA:[-200,'n','i']},{cut:1,fr:{AR:-40},tw:4}],
+['BA','Bangku ini kosong, kok. Duduk saja. Mau keripik?',6,[75,310,2.2],{BA:[60,'h','e']}],
+['AR','Terima kasih. Aku Arga.',6,[125,310,2.2],{AR:[125,'h','w']}],
+['BA','Aku Bagas. Hari pertama sekolah, aku sudah lapar. Itu tanda-tanda bakat.',6,[75,310,2.2],{BA:[60,'y','e']}],
+['SI','Selamat pagi, anak-anak. Ibu Siti, wali kelas kalian.',6,[290,310,2],{SI:[290,'n','r'],NA:[230,'n','i']},{fr:{SI:420,NA:420},tw:2.5}],
+['SI','Sebelum belajar, Ibu mau tahu satu hal. Siapa yang tadi pagi terlambat?',6,[290,310,2],{SI:[290,'a','h'],NA:[230,'h','i']}],
+['N','Arga mengangkat tangan pelan-pelan. Bagas juga. Ternyata, Bagas telat karena sarapan dua kali.',6,[95,320,1.7],{AR:[125,'s','f'],BA:[60,'s','f']}],
+['SI','Kalian berdua dapat tugas besok: membersihkan papan tulis!',6,[290,310,2],{SI:[290,'a','r'],AR:[125,'s','i'],BA:[60,'s','i']}],
+['N','Hari pertama yang kacau. Tapi di bangku itu, tanpa disadari, sebuah persahabatan dimulai.',6,[95,320,1.6],{AR:[125,'h','i'],BA:[60,'h','i'],SI:[290,'n','i']}],
+['N','Namun, di jendela belakang kelas, seorang gadis berseragam kuno diam-diam memperhatikan mereka.',6,[290,230,1.7],{SN:[325,'n','i',.75,-1,-70]},{fr:{SN:[325,0]},tw:2.5,sx:'t'}],
+['FI','Tadi kamu lihat nggak? Di jendela itu?',6,[200,310,2],{FI:[220,'s','i'],SN:[325,'n','i',.75,-1,-70]},{fr:{FI:420},tw:2.5}],
+['AR','Lihat apa? Di sana tidak ada siapa-siapa.',6,[125,310,2.2],{AR:[125,'s','r'],SN:[325,'n','i',0,-1,-70],FI:[220,'s','i']},{tw:1}]
+];
+const NK=['dk','gd','gate','door'],GC=[0,'#a8743c','#6e6e7a','#b8b2a4','#8bbf6a','#d8c7a0','#c9a064'];let R=[],D=[],Ts=[],TT=0,SXL=[],CUTS=[];
+(function(){let cur={};IDS.forEach(i=>cur[i]=[-200,1,'n','i',0,0]);let cam=[180,330,1],sc=1;const cs={dk:0,gd:0,gate:0,door:0,al:0,rd:0};
+B.forEach(b=>{const e=b[5]||{},st=b[4]||{},pc={};IDS.forEach(i=>pc[i]=cur[i].slice());const pcam=cam.slice(),pv=NK.map(k=>cs[k]);
+sc=b[2];cam=b[3];for(const id in st){const s=st[id];cur[id]=[s[0],s[3]===undefined?1:s[3],s[1],s[2],s[4],s[5]||0]}
+for(const k in cs)if(e[k]!==undefined)cs[k]=e[k];
+const c={};IDS.forEach(i=>c[i]=cur[i].slice());
+const r={w:b[0],sc,cam:cam.slice(),c,pc,pcam,pv,s:Object.assign({},cs),sx:e.sx,tw:e.tw,cut:e.cut};
+if(e.cut)IDS.forEach(i=>pc[i]=c[i].slice());
+if(e.fr)for(const i in e.fr){const f=e.fr[i];if(Array.isArray(f)){pc[i][0]=f[0];pc[i][1]=f[1]}else pc[i][0]=f}
+if(e.cut){r.pcam=r.cam.slice();r.pv=NK.map(k=>cs[k])}
+R.push(r)})})();
+function setDur(d){D=d.slice();Ts=[];let s=2.5;D.forEach(x=>{Ts.push(s);s+=x});TT=s+3;SXL=[];CUTS=[];R.forEach((r,i)=>{if(r.sx)SXL.push([Ts[i]+.15,r.sx]);if(r.cut&&i>0)CUTS.push(Ts[i])})}
+setDur(B.map(b=>b[1].length*.066+.6));
+function at(t){let i=0;while(i<R.length-1&&t>=Ts[i+1])i++;const r=R[i],tl=t-Ts[i],tw=r.tw||Math.min(1.8,D[i]*.7),u=cl(tl/tw,0,1),uc=cl(tl/1.4,0,1);return{i,r,tl,e:u*u*(3-2*u),ec:uc*uc*(3-2*uc)}}
+const px=(id,t)=>{const{r,e}=at(t);return[L(r.pc[id][0],r.c[id][0],e),L(r.pc[id][1],r.c[id][1],e),L(r.pc[id][5],r.c[id][5],e)]};
+const E={n:[0,0,1,5,1.5],h:[0,-3,1,7,2.6],s:[0,-5,1.25,4,5],w:[12,-1,1.12,5,2.2],a:[-14,2,1,6,4],y:[-10,0,.85,7,2.2]};
+function fa(id,ex,t,tk,off){const[a,by,es,mx,my]=E[ex]||E.n,bl=(t+off)%3.4<.13?.1:1;sa(id+'e','transform',`translate(0 3) scale(${es} ${es*bl}) translate(0 -3)`);sa(id+'p','transform',`translate(${1.5+sn(t*.8+off)*1} ${sn(t*.5+off)*.8})`);sa(id+'q1','transform',`translate(0 ${by}) rotate(${-a} -10 -8)`);sa(id+'q2','transform',`translate(0 ${by}) rotate(${a} 12 -8)`);const m=$(id+'m');m.setAttribute('rx',mx+(tk?sn(t*11)*1.6:0));m.setAttribute('ry',my+tk*4.5)}
+function ar(p,t,ph,tk,mv){const s=sn(t*2)*3;switch(p){case'r':return[8,-85+sn(t*6)*6];case'u':return[150+sn(t*14)*10,-150-sn(t*14)*10];case'f':return[8,-150+sn(t*8)*10];case'w':return[8,-140+sn(t*9)*25];case'h':return[50,-50];case'n':return[40+sn(t*5)*4,-40-sn(t*5)*4];case'e':return[8,-135+sn(t*6)*12];case'z':return[10,-10];default:return tk&&!mv?[10+sn(t*5+1)*12,-30+sn(t*6)*22]:[mv?sn(ph*1.6)*42:8+s,mv?-sn(ph*1.6)*42:-8-s]}}
+const FD={},LZ={};IDS.forEach(i=>{FD[i]=1;LZ[i]=0});let lastT=0;
+function upd(t){const{i,r,tl,ec}=at(t),s=r.s,dtt=Math.abs(t-lastT),sm=dtt>.2?1:Math.min(1,dtt*10);lastT=t;
+let[cx,cy,z]=r.pcam.map((v,k)=>L(v,r.cam[k],ec));z=Math.max(1,z)*(1+.008*sn(t*.6));cx+=sn(t*.9)*1.5;cy+=sn(t*1.3);cx=cl(cx,180/z,360-180/z);cy=cl(cy,320/z,640-320/z);
+sa('cam','transform',`translate(180 320) scale(${z}) translate(${-cx} ${-cy})`);
+for(let k=1;k<=6;k++)sa('m'+k,'display',r.sc===k?'inline':'none');sa('fgd','display',r.sc===6?'inline':'none');
+sa('near','display','inline');$('near').firstElementChild.setAttribute('fill',GC[r.sc]);sa('rd','opacity',s.rd&&r.sc===2?.9:0);sa('rd','stroke-dashoffset',-t*120);
+const V={};NK.forEach((k,j)=>V[k]=L(r.pv[j],s[k],ec));
+sa('dk','opacity',V.dk);sa('gd','opacity',V.gd);sa('fd','opacity',cl(Math.max(0,...CUTS.map(c=>1-Math.abs(t-c)/.5)),0,1));
+if(r.sc===1)sa('ac','transform',`translate(285 322) rotate(${s.al?sn(t*50)*9:0})`);
+if(r.sc===3){sa('gl','transform',`translate(${-80*(1-V.gate)} 0)`);sa('gr','transform',`translate(${80*(1-V.gate)} 0)`);sa('sd','transform',`translate(${V.door*40} 0) scale(${1-V.door*.7} 1)`)}
+if(r.sc===4)sa('fg','transform',`skewY(${sn(t*3)*4})`);
+const pos={};IDS.forEach(id=>pos[id]=px(id,t));
+const tkOf=id=>r.w===id&&tl>=0&&tl<D[i]-.45?.5+.5*Math.abs(sn(t*17)):0;
+IDS.forEach(id=>{const[x,op,yo]=pos[id];if(x<-120||x>480||op<.02){sa(id,'display','none');return}sa(id,'display','inline');const[,,ex,pose,dr]=r.c[id];
+const v=(px(id,t+.1)[0]-x)*10,mv=Math.abs(v)>8,run=Math.abs(v)>50;let tg=mv?Math.sign(v):dr||0;
+if(!tg){let bd=1e9;IDS.forEach(j=>{if(j!==id&&pos[j][1]>.5&&pos[j][0]>-10&&pos[j][0]<370){const d=Math.abs(pos[j][0]-x);if(d<bd){bd=d;tg=Math.sign(pos[j][0]-x)||1}}})}
+if(!tg)tg=FD[id]<0?-1:1;FD[id]+=(tg-FD[id])*sm;LZ[id]+=((pose==='z'?1:0)-LZ[id])*sm;const lz=LZ[id];
+const ph=x*(run?.17:.12),sw=mv?sn(ph)*(run?42:30):0,tk=tkOf(id),bob=(mv?-Math.abs(sn(ph))*(run?5:3):0)+tk*sn(t*17)*1.2;
+sa(id,'transform',`translate(${x} ${410+yo-60*lz}) rotate(${-90*lz}) scale(${FD[id]} 1)`);sa(id,'opacity',op);
+if(!('l1' in {}))0;
+if($(id+'l1')){sa(id+'l1','transform',`translate(0 ${-Math.max(0,sw)*.12}) rotate(${sw} -8 -54)`);sa(id+'l2','transform',`translate(0 ${-Math.max(0,-sw)*.12}) rotate(${-sw} 8 -54)`)}
+sa(id+'b','transform',`translate(0 ${bob-50}) rotate(${run?9:0}) scale(1 ${1+.012*sn(t*2.2+id.charCodeAt(0))}) translate(0 50)`);
+const a=ar(pose,t,ph,tk,mv),w=WD[id]+2;sa(id+'a1','transform',`translate(${-w} -96) rotate(${a[0]})`);sa(id+'a2','transform',`translate(${w} -96) rotate(${a[1]})`);
+sa(id+'h','transform',`translate(0 -136) rotate(${sn(t*1.6)*3+tk*sn(t*8)*3+(pose==='n'?8:0)+(run?6:0)})`);fa(id,ex,t,tk,id.charCodeAt(0)*.3)});
+const end=Ts[Ts.length-1]+D[D.length-1],cd=$('cd'),ct=t<2.5?'Geng Kelas 10-C<small>Episode 1: Hari Pertama</small>':t>=end?'BERSAMBUNG<small>Episode 2: Kantin Ajaib</small>':'';if(cd.innerHTML!==ct)cd.innerHTML=ct;
+const f=q=>`${String(Math.floor(q/60)).padStart(2,'0')}:${String(Math.floor(q%60)).padStart(2,'0')}`;$('tm').textContent=`${f(t)} / ${f(TT)}`;$('fl2').style.width=(t/TT*100)+'%'}
+let t=0,pl=false,last=null,ex=false;
+function ui(){$('bp').classList.toggle('on',pl);$('bz').classList.toggle('on',!pl&&t>0&&t<TT)}
+function play(){if(t>=TT)t=0;pl=true;last=null;$('ov').style.display='none';ui()}
+function pause(){pl=false;ui()}
+function restart(){t=0;play()}
+$('bp').onclick=play;$('bz').onclick=pause;$('br').onclick=restart;$('ob').onclick=play;
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&pl)pause()});
+function loop(ts){if(pl){const dt=last==null?0:Math.min(.1,(ts-last)/1000);t+=dt;if(t>=TT){t=TT;pl=false;$('ov').style.display='flex';$('ov').querySelector('h2').textContent='Bersambung...';$('ob').textContent='↻ Putar ulang';$('ob').onclick=restart;ui()}}
+last=ts;if(!ex)upd(t);requestAnimationFrame(loop)}
+upd(0);ui();requestAnimationFrame(loop);
+</script></body></html>
